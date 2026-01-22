@@ -10,8 +10,237 @@
 *{
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
+
+/* gradient color */
+
+:root{
+  --main-gradient: linear-gradient(90deg, #9100F8, #FB09B4, #F7E93F);
+}
+
+
+/* end */
 
 body{
     background-color: #1A0B2E;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+/* header style */
+
+header{
+    
+}
+
+.color{
+    background: var(--main-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    
+}
+
+.logo h2{
+  font-size: 1.8rem;
+  font-weight: 900px;
+  color: #fff;
+}
+
+
+.menu-info{
+    /* border: 2px solid tomato; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    padding: 15px;
+
+}
+
+
+
+nav .menu{
+  display: flex;
+  list-style-type: none;
+  gap: 32px;
+  font-size: 1.1rem;
+}
+
+
+.menu li a{
+    text-decoration: none;
+    color: #fff;
+    line-height: 120%;  
+}
+
+.btn{
+    padding:10px 20px;
+    background: var(--main-gradient);
+    color:#fff;
+    text-decoration:none;
+    border-radius:25px;
+    display:inline-block;
+    font-size: 0.8rem;
+}
+
+nav #hamburger{
+    color: #fff;
+    margin-right: 5px;
+    display: none;
+
+}
+
+
+/* Banner-Design */
+
+#banner{
+    max-width: 1600px;
+    height: 760px;
+    margin: 0 auto;
+    padding: 15px;
+    margin-top: 20px;
+    background-image: url(../assets/hero-bg.png);    
+}
+
+
+
+
+
+#banner img{
+    max-width: 1600px;
+    width: 350px;
+    height: 350px;
+    background-repeat: no-repeat;
+    box-sizing: border-box;
+    /* border: 8px solid rgba(42, 24, 108, 1); */
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin:  100px  610px;
+    
+      
+}
+
+
+
+
+.banner-info{
+    text-align: center;
+    margin-bottom: 20px;
+    margin: 0 auto;
+}
+
+.banner-title{
+    font-size: 3rem;
+    color: #fff;
+    line-height: auto;
+    padding: 15px;
+}
+
+.banner-decription{
+    font-size: 1.1rem;
+    color: #fff;
+    line-height: auto;
+    margin-bottom: 30px;
+    
+}
+
+.btn-info{
+    padding: 10px;
+    text-align: center;  
+}
+#banner-btn-1{
+    border-radius: 25px;
+    padding: 10px 5px;
+    text-decoration: none;
+    font-size: 1.0rem;
+    background: var(--main-gradient);
+    color: #fff;
+    margin-right: 10px;  
+    
+}
+#banner-btn-2{
+    border:1px solid #00ff88;
+    border-radius: 25px;
+    padding: 10px 5px;
+    text-decoration: none;
+    font-size: 1.0rem; 
+    color: #00ff88;
+    margin-left: 10px;
+  
+   
+}
+
+/* Footer style */
+
+.footer-container{
+    max-width: 1600px;
+    height: 412px;
+    margin: 0 auto;
+    background-image: url(../assets/footer-bg.png);
+    text-align: center;
+    /* vertical-align: middle; */
+   
+}
+
+.footer-content{
+  
+
+   
+    gap: 32;
+}
+   
+    
+#footer-logo{
+    color: #fff;
+
+}
+
+.footer-content>p{
+    margin-top: 10x;
+    color: #fff;
+}
+.list-item{
+    display: flex;
+    list-style-type: none;
+    gap: 10px;
+    text-decoration: none;
+    justify-content: center;
+    margin-top: 10px;
+    color: #fff;  
+/* 
+    display: flex;
+    list-style-type: none;
+    gap: 32px;
+    font-size: 1.1rem; */
+}
+
+.list-item{
+    
+    
+    
+
+}
+
+
+
+
+
+/* Responsive Style */
+
+@media screen and (max-width: 576px ){
+    nav .menu{
+        display: none;
+    }
+
+    .btn{
+        display: none;
+    }
+
+   nav #hamburger{
+    display: inline; 
+}
+
 }
